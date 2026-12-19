@@ -36,6 +36,7 @@ jobs:
   firmware-build:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         env: [esp32s3, esp32]
     steps:
@@ -52,6 +53,7 @@ jobs:
         working-directory: firmware
         run: pio run -e ${{ matrix.env }}
       - uses: actions/upload-artifact@v4
+        continue-on-error: true  # an account's artifact storage can be full; the build result still counts
         with:
           name: firmware-${{ matrix.env }}
           path: firmware/.pio/build/${{ matrix.env }}/firmware.bin
