@@ -1,0 +1,23 @@
+{
+  "name": "Racing (controller games)",
+  "mode": "xbox_ble",
+  "description": "W = gas (RT), S = brake (LT), A/D steer with the left stick. Space = handbrake, Shift = nitro.",
+  "buttons": {
+    "W": "RT",
+    "Up": "RT",
+    "S": "LT",
+    "Down": "LT",
+    "Space": "A",
+    "Shift": "B",
+    "E": "RB",
+    "Q": "LB",
+    "C": "Y",
+    "R": "X",
+    "Tab": "VIEW",
+    "Esc": "MENU"
+  },
+  "left_stick": {"left": "A", "right": "D", "walk_modifier": "Ctrl", "walk_scale": 0.5},
+  "right_stick_keys": {"left": "Left", "right": "Right"},
+  "mouse_stick": {"enabled": false},
+  "capture_hotkey": "F8"
+}

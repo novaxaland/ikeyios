@@ -1,0 +1,22 @@
+{
+  "name": "Keyboard + mouse + taps (Bluetooth)",
+  "mode": "kbm_ble",
+  "description": "Your keyboard types on the iPhone and your mouse moves the AssistiveTouch pointer (click = tap). Keys with a tap point touch that spot on the screen (portrait only, one finger, a short delay). Edit the tap points for your game.",
+  "passthrough_keyboard": true,
+  "passthrough_mouse": true,
+  "mouse_scale": 1.0,
+  "taps": [
+    {"key": "Space", "x": 0.85, "y": 0.88, "action": "click", "hold_ms": 40, "label": "Jump / main button"},
+    {"key": "E", "x": 0.70, "y": 0.80, "action": "click", "hold_ms": 40, "label": "Action"},
+    {"key": "F", "x": 0.5, "y": 0.5, "action": "hold", "hold_ms": 0, "label": "Hold centre"}
+  ],
+  "tap_settings": {
+    "width_counts": 1250,
+    "height_counts": 2700,
+    "step": 10,
+    "interval_ms": 8,
+    "home_reports": 25,
+    "home_every_tap": true
+  },
+  "capture_hotkey": "F8"
+}

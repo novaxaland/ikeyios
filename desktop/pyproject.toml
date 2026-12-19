@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iphone-bridge"
+version = "1.0.0"
+description = "Play iPhone games with your laptop keyboard and mouse: AirPlay mirror + ESP32 Bluetooth/USB controller dongle"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "NOVAX STUDIO" }]
+dependencies = [
+    "pyserial>=3.5",
+    "pynput>=1.7.6",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.5"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+iphone-bridge = "iphone_bridge.cli:main"
+
+[tool.setuptools]
+packages = ["iphone_bridge", "iphone_bridge.gui"]
+
+[tool.setuptools.package-data]
+iphone_bridge = ["profiles/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

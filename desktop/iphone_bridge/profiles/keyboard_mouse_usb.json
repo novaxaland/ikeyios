@@ -1,0 +1,10 @@
+{
+  "name": "Keyboard + mouse (USB cable)",
+  "mode": "kbm_usb",
+  "description": "Needs an ESP32-S3 board with its USB port cabled to the iPhone (USB-C iPhone, or Lightning with Apple's Lightning to USB Camera Adapter). Same as the Bluetooth version, with a cable instead.",
+  "passthrough_keyboard": true,
+  "passthrough_mouse": true,
+  "mouse_scale": 1.0,
+  "taps": [],
+  "capture_hotkey": "F8"
+}

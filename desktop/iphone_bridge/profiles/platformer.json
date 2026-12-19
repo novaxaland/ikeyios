@@ -1,0 +1,22 @@
+{
+  "name": "Platformer / retro (controller games)",
+  "mode": "xbox_ble",
+  "description": "Arrow keys or WASD on the d-pad, Z/Space = A, X = B, A/S = X/Y. Good for emulators and 2D games.",
+  "buttons": {
+    "Up": "DPAD_UP", "W": "DPAD_UP",
+    "Down": "DPAD_DOWN", "S": "DPAD_DOWN",
+    "Left": "DPAD_LEFT", "A": "DPAD_LEFT",
+    "Right": "DPAD_RIGHT", "D": "DPAD_RIGHT",
+    "Space": "A", "Z": "A",
+    "X": "B",
+    "C": "X",
+    "V": "Y",
+    "Q": "LB",
+    "E": "RB",
+    "Enter": "MENU",
+    "Backspace": "VIEW"
+  },
+  "mouse_stick": {"enabled": false},
+  "turbo": {},
+  "capture_hotkey": "F8"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Shooter (controller games)",
+  "mode": "xbox_ble",
+  "description": "FPS/TPS layout for games with Xbox controller support. WASD moves, the mouse aims (right stick), left click fires (RT), right click aims (LT).",
+  "buttons": {
+    "MouseLeft": "RT",
+    "MouseRight": "LT",
+    "Space": "A",
+    "C": "B",
+    "Ctrl": "B",
+    "R": "X",
+    "F": "X",
+    "1": "Y",
+    "WheelUp": "Y",
+    "WheelDown": "Y",
+    "Q": "LB",
+    "E": "RB",
+    "Shift": "LS",
+    "V": "RS",
+    "MouseMiddle": "RS",
+    "Tab": "VIEW",
+    "Esc": "MENU",
+    "Up": "DPAD_UP",
+    "Down": "DPAD_DOWN",
+    "Left": "DPAD_LEFT",
+    "Right": "DPAD_RIGHT"
+  },
+  "toggles": [],
+  "turbo": {},
+  "left_stick": {"up": "W", "down": "S", "left": "A", "right": "D", "walk_modifier": "Alt", "walk_scale": 0.45},
+  "mouse_stick": {
+    "enabled": true,
+    "target": "right",
+    "sensitivity": 14.0,
+    "curve": 0.85,
+    "deadzone_compensation": 0.14,
+    "max_output": 1.0,
+    "smoothing": 0.3,
+    "hold_ms": 30,
+    "invert_y": false
+  },
+  "capture_hotkey": "F8"
+}

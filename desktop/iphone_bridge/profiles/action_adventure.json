@@ -1,0 +1,40 @@
+{
+  "name": "Action / adventure (controller games)",
+  "mode": "xbox_ble",
+  "description": "Third-person action and RPG games with controller support. WASD moves, the mouse turns the camera, Space jumps, Shift dodges or sprints.",
+  "buttons": {
+    "Space": "A",
+    "Shift": "B",
+    "MouseRight": "B",
+    "MouseLeft": "X",
+    "E": "Y",
+    "Q": "RT",
+    "F": "LB",
+    "R": "RB",
+    "Z": "LT",
+    "MouseMiddle": "RS",
+    "Ctrl": "LS",
+    "Tab": "VIEW",
+    "M": "VIEW",
+    "Esc": "MENU",
+    "1": "DPAD_UP",
+    "2": "DPAD_RIGHT",
+    "3": "DPAD_DOWN",
+    "4": "DPAD_LEFT",
+    "Up": "DPAD_UP",
+    "Down": "DPAD_DOWN",
+    "Left": "DPAD_LEFT",
+    "Right": "DPAD_RIGHT"
+  },
+  "left_stick": {"up": "W", "down": "S", "left": "A", "right": "D", "walk_modifier": "Alt", "walk_scale": 0.4},
+  "mouse_stick": {
+    "enabled": true,
+    "target": "right",
+    "sensitivity": 10.0,
+    "curve": 1.0,
+    "deadzone_compensation": 0.12,
+    "smoothing": 0.45,
+    "hold_ms": 40
+  },
+  "capture_hotkey": "F8"
+}

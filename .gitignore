@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+firmware/.pio/
+firmware/test_host/test_protocol
+firmware/test_host/main_check_*
+firmware/test_host/*.o
+.vscode/
+.DS_Store
